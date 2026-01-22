@@ -22,32 +22,98 @@
   <body>
     <header class="page-header">
       <div class="container header-container">
-        <nav class="navigation header-nav">
-          <a href="./index.html" class="link logo-header"
-            >Web<span class="studio-navyblue">Studio</span></a
+        <nav class="header-nav">
+          <a href="./index.html" class="logo logo-header"
+            >Web<span class="logo-part">Studio</span></a
           >
-          <ul class="header-nav">
+          <ul class="header-list">
             <li>
               <a href="./index.html" class="navigation-links current">Studio</a>
             </li>
-            <li><a href="" class="navigation-links">Portfolio</a></li>
-            <li><a href="" class="navigation-links">Contacts</a></li>
+            <li><a href="#" class="navigation-links">Portfolio</a></li>
+            <li><a href="#" class="navigation-links">Contacts</a></li>
           </ul>
         </nav>
         <address class="contact-information">
           <ul class="contact-info-header">
             <li>
-              <a class="link contact-link" href="mailto:info@devstudio.com"
+              <a class="contact-link" href="mailto:info@devstudio.com"
                 >info@devstudio.com</a
               >
             </li>
             <li>
-              <a class="link contact-link" href="tel:+110001111111"
+              <a class="contact-link" href="tel:+110001111111"
                 >+11 (000) 111-11-11</a
               >
             </li>
           </ul>
         </address>
+        <button class="mobile-menu-button" data-menu-open>
+          <svg class="mobile-menu-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-mobile-menu"></use>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-menu" data-menu>
+        <div class="container mobile-menu-container">
+          <button type="button" class="mobile-menu-close" data-menu-close>
+            <svg class="icon-markno" width="8" height="8">
+              <use href="./images/icons.svg#icon-markno"></use>
+            </svg>
+          </button>
+          <nav class="mobile-menu-nav">
+            <ul class="mobile-menu-nav-list">
+              <li>
+                <a class="mobile-menu-nav-links" href="./index.html">Studio</a>
+              </li>
+              <li><a class="mobile-menu-nav-links" href="#">Portfolio</a></li>
+              <li><a class="mobile-menu-nav-links" href="#">Contacts</a></li>
+            </ul>
+          </nav>
+          <address class="mobile-menu-contact">
+            <ul class="mobile-menu-contact-list">
+              <li>
+                <a class="mobile-menu-contact-info" href="tel:+110001111111"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li>
+                <a
+                  class="mobile-menu-contact-info"
+                  href="mailto:info@devstudio.com"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+          </address>
+          <ul class="list-socials-mobile">
+            <li class="mobile-menu-icon-bg">
+              <a href="#" class="mobile-menu-socials"
+                ><svg class="socials-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-instagram"></use></svg
+              ></a>
+            </li>
+            <li class="mobile-menu-icon-bg">
+              <a href="#" class="mobile-menu-socials"
+                ><svg class="socials-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-twitter"></use></svg
+              ></a>
+            </li>
+            <li class="mobile-menu-icon-bg">
+              <a href="#" class="mobile-menu-socials"
+                ><svg class="socials-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-facebook"></use></svg
+              ></a>
+            </li>
+            <li class="mobile-menu-icon-bg">
+              <a href="#" class="mobile-menu-socials"
+                ><svg class="socials-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-linkedin"></use></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
       </div>
     </header>
     <main>
@@ -55,7 +121,7 @@
       <section class="effective-solution">
         <div class="container">
           <h1 class="title-banner">Effective Solutions for Your Business</h1>
-          <button type="button" class="order-service-button">
+          <button type="button" class="order-service-button" data-modal-open>
             Order Service
           </button>
         </div>
@@ -68,7 +134,7 @@
           <h2 class="visually-hidden">Values</h2>
           <ul class="values-list">
             <li class="values-item">
-              <div class="values-container">
+              <div class="values-container values-container-mobile-tablet">
                 <svg width="64" height="64">
                   <use href="./images/icons.svg#icon-antenna"></use>
                 </svg>
@@ -128,6 +194,10 @@
             <li class="item-our-team">
               <img
                 src="./images/mark-guerrero.jpg"
+                srcset="
+                  ./images/mark-guerrero.jpg    1x,
+                  ./images/mark-guerrero@2x.jpg 2x
+                "
                 alt="a bearded man with short dark hair, wearing a light blue shirt"
                 width="264"
                 height="260"
@@ -170,6 +240,7 @@
             <li class="item-our-team">
               <img
                 src="./images/tom-ford.jpg"
+                srcset="./images/tom-ford.jpg 1x, ./images/tom-ford@2x.jpg 2x"
                 alt="a young man with short brown hair and a smile, wearing a light blue shirt"
                 width="264"
                 height="260"
@@ -212,6 +283,10 @@
             <li class="item-our-team">
               <img
                 src="./images/camila-garcia.jpg"
+                srcset="
+                  ./images/camila-garcia.jpg    1x,
+                  ./images/camila-garcia@2x.jpg 2x
+                "
                 alt="a woman with long dark hair, wearing a pink sweater"
                 width="264"
                 height="260"
@@ -254,6 +329,10 @@
             <li class="item-our-team">
               <img
                 src="./images/daniel-wilson.jpg"
+                srcset="
+                  ./images/daniel-wilson.jpg    1x,
+                  ./images/daniel-wilson@2x.jpg 2x
+                "
                 alt="a man with short brown hair and light stubble, wearing a gray sweater"
                 width="264"
                 height="260"
@@ -305,11 +384,33 @@
           <ul class="list-our-portfolio">
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/banking-app.jpg"
-                  alt="bank application"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/banking-app-desk.jpg    1x,
+                      ./images/banking-app-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/banking-app-tab.jpg    1x,
+                      ./images/banking-app-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/banking-app-mob.jpg    1x,
+                      ./images/banking-app-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/banking-app-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -323,11 +424,33 @@
             </li>
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/cashless-payment.jpg"
-                  alt="cashless payment"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/cashless-payment-desk.jpg    1x,
+                      ./images/cashless-payment-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/cashless-payment-tab.jpg    1x,
+                      ./images/cashless-payment-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/cashless-payment-mob.jpg    1x,
+                      ./images/cashless-payment-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/cashless-payment-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -341,11 +464,33 @@
             </li>
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/meditation-app.jpg"
-                  alt="meditation application"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/meditation-app-desk.jpg    1x,
+                      ./images/meditation-app-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/meditation-app-tab.jpg    1x,
+                      ./images/meditation-app-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/meditation-app-mob.jpg    1x,
+                      ./images/meditation-app-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/meditation-app-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -359,11 +504,33 @@
             </li>
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/taxi-service.jpg"
-                  alt="taxi service"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/taxi-service-desk.jpg    1x,
+                      ./images/taxi-service-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/taxi-service-tab.jpg    1x,
+                      ./images/taxi-service-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/taxi-service-mob.jpg    1x,
+                      ./images/taxi-service-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/taxi-service-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -377,11 +544,33 @@
             </li>
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/screen-illustrations.jpg"
-                  alt="screen illustrations"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/screen-illustration-desk.jpg    1x,
+                      ./images/screen-illustration-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/screen-illustration-tab.jpg    1x,
+                      ./images/screen-illustration-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/screen-illustration-mob.jpg    1x,
+                      ./images/screen-illustration-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/screen-illustration-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -395,11 +584,33 @@
             </li>
             <li class="portfolio-item">
               <div class="overlay">
-                <img
-                  src="./images/online-courses.jpg"
-                  alt="online courses"
-                  width="360"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/online-courses-desk.jpg    1x,
+                      ./images/online-courses-desk@2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/online-courses-tab.jpg    1x,
+                      ./images/online-courses-tab@2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/online-courses-mob.jpg    1x,
+                      ./images/online-courses-mob@2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/online-courses-mob.jpg"
+                    alt="portfolio picture"
+                  />
+                </picture>
                 <p class="overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -414,14 +625,14 @@
           </ul>
         </div>
       </section>
-      <!-- #endregion our portfolio -->
     </main>
+    <!-- #endregion our portfolio -->
 
     <footer class="bottom">
       <div class="container footer-container">
         <div class="promo-message">
-          <a href="./index.html" class="link logo-footer"
-            >Web<span class="studio-footer">Studio</span></a
+          <a href="./index.html" class="logo logo-footer"
+            >Web<span class="logo-part">Studio</span></a
           >
           <p class="footer-text">
             Increase the flow of customers and sales for your business with
@@ -432,28 +643,28 @@
           <p class="footer-text footer-social-title">Social media</p>
           <ul class="social-media-list-footer">
             <li class="list-social-media-footer">
-              <a class="fsocial-link-icon" href="#">
+              <a class="social-link-icon" href="#">
                 <svg class="socials-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-instagram"></use>
                 </svg>
               </a>
             </li>
             <li class="list-social-media-footer">
-              <a class="fsocial-link-icon" href="#">
+              <a class="social-link-icon" href="#">
                 <svg class="socials-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-twitter"></use>
                 </svg>
               </a>
             </li>
             <li class="list-social-media-footer">
-              <a class="fsocial-link-icon" href="#">
+              <a class="social-link-icon" href="#">
                 <svg class="socials-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-facebook"></use>
                 </svg>
               </a>
             </li>
             <li class="list-social-media-footer">
-              <a class="fsocial-link-icon" href="#">
+              <a class="social-link-icon" href="#">
                 <svg class="socials-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-linkedin"></use>
                 </svg>
@@ -482,9 +693,9 @@
         </div>
       </div>
     </footer>
-    <div class="modal-overlay is-open">
+    <div class="modal-overlay" data-modal>
       <div class="modal">
-        <button type="button" class="button-close-modal">
+        <button type="button" class="button-close-modal" data-modal-close>
           <svg class="icon-markno" width="8" height="8">
             <use href="./images/icons.svg#icon-markno"></use>
           </svg>
@@ -554,19 +765,23 @@
               id="user-privacy"
               value="true"
             />
-            <label for="user-privacy" class="checkbox-title">
+            <label for="user-privacy" class="checkbox-box">
               <span class="checkbox-icon">
                 <svg class="icon-checkbox" width="10" height="8">
                   <use href="./images/icons.svg#icon-markyes"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a href="#" class="privacy-policy">Privacy Policy</a>
+              <span>
+                I accept the terms and conditions of the
+                <a href="#" class="privacy-policy">Privacy Policy</a></span
+              >
             </label>
           </div>
           <button class="button-form" type="submit">Send</button>
         </form>
       </div>
     </div>
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>
